@@ -1,0 +1,8 @@
+strands-agents
+python-dotenv
+strands-agents[openai]
+strands-agents[otel]
+strands-agents-tools 
+langfuse
+uv
+bedrock-agentcore
